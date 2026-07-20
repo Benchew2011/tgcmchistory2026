@@ -98,6 +98,13 @@ li {
     background: #e5ddd4;
     display: block;
 }
+.logo {
+    width: 100%;
+    max-width: 720px;
+    height: auto;
+    display: block;
+    margin: 0 auto 1.5rem;
+}
 .image-grid figcaption {
     font-size: 0.8rem;
     color: #4d5e62;
