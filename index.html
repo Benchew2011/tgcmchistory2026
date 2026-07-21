@@ -225,14 +225,14 @@
       <div class="image-grid">
         <figure>
           <div class="img-placeholder" style="padding:0; overflow:hidden; background:transparent;">
-            <img src="assets/xiantangdaibiao.jpg" style="width:100%; height:auto; display:block; border-radius:12px;">
+            <img src="assets/bb1991.jpg" style="width:100%; height:auto; display:block; border-radius:12px;">
           </div>
           <figcaption>后排：左一叶观池牧师 <br>前排：左二萧伟恩，左三林国雄 <br></figcaption>
         </figure>
 
         <figure>
           <div class="img-placeholder" style="padding:0; overflow:hidden; background:transparent;">
-            <img src="assets/xiantangdaibiao.jpg" style="width:100%; height:auto; display:block; border-radius:12px;">
+            <img src="assets/bb19912.png" style="width:100%; height:auto; display:block; border-radius:12px;">
           </div>
           <figcaption>前二排（军官）：左一陈其鸿，左二箫伟恩，左三林家进，（中）萧添贵牧师，右一苏茶传道，右二李莉凤 <br></figcaption>
         </figure>
@@ -248,7 +248,10 @@
       <p>幼儿园创办初期的两位先锋教师分别为谢秀芬老师（兼任园长）以及 Mrs. James 老师（印籍）。卫理幼儿园的成立，不仅开启了教会教育事工的新篇章，也逐渐成为教会与社区建立关系的重要桥梁，为福音工作带来深远影响。</p>
       <div class="image-grid">
         <figure>
-          <div class="img-placeholder">📷 丹绒士拔卫理幼儿园</div>
+          <div class="img-placeholder" style="padding:0; overflow:hidden; background:transparent;">
+            <img src="assets/kindergarden.png" style="width:100%; height:auto; display:block; border-radius:12px;">
+          </div>
+          <figcaption>丹绒士拔卫理幼儿园 <br></figcaption>
         </figure>
       </div>
       <!-- 八、卫理之家 -->
@@ -263,7 +266,10 @@
       <p>后来，该房屋正式命名为"卫理之家"，不仅成为牧者宿舍，也成为推动幼儿教育事工的重要转折点，为日后卫理幼儿园的成立奠定基础。</p>
       <div class="image-grid">
         <figure>
-          <div class="img-placeholder">📷 卫理之家</div>
+          <div class="img-placeholder" style="padding:0; overflow:hidden; background:transparent;">
+            <img src="assets/wesleyhome.jpg" style="width:100%; height:auto; display:block; border-radius:12px;">
+          </div>
+          <figcaption>卫理之家 <br></figcaption>
         </figure>
       </div>
       <!-- 九、2000年代 -->
@@ -288,14 +294,26 @@
       </div>
       <div class="image-grid">
         <figure>
-          <div class="img-placeholder">📷 拆除旧堂</div>
+          <div class="img-placeholder" style="padding:0; overflow:hidden; background:transparent;">
+            <img src="assets/cc1.jpg" style="width:100%; height:auto; display:block; border-radius:12px;">
+          </div>
+          <figcaption>拆除旧堂 <br></figcaption>
         </figure>
+
         <figure>
-          <div class="img-placeholder">📷 奠基仪式</div>
+          <div class="img-placeholder" style="padding:0; overflow:hidden; background:transparent;">
+            <img src="assets/cc2.JPG" style="width:100%; height:auto; display:block; border-radius:12px;">
+          </div>
+          <figcaption>奠基仪式 <br></figcaption>
         </figure>
+
         <figure>
-          <div class="img-placeholder">📷 动土礼：2019年4月14日由张儒新牧师主持</div>
+          <div class="img-placeholder" style="padding:0; overflow:hidden; background:transparent;">
+            <img src="assets/cc3.jpg" style="width:100%; height:auto; display:block; border-radius:12px;">
+          </div>
+          <figcaption>动土礼：2019年4月14日由张儒新牧师主持 <br></figcaption>
         </figure>
+
       </div>
       <div class="highlight-box">
         <p>
@@ -303,12 +321,21 @@
         </p>
       </div>
       <div class="image-grid">
+
         <figure>
-          <div class="img-placeholder">📷 竣工：2024年11月11日</div>
+          <div class="img-placeholder" style="padding:0; overflow:hidden; background:transparent;">
+            <img src="assets/unnamed.jpg" style="width:100%; height:auto; display:block; border-radius:12px;">
+          </div>
+          <figcaption>竣工：2024年11月11日 <br></figcaption>
         </figure>
+
         <figure>
-          <div class="img-placeholder">📷 启用：2025年10月5日</div>
+          <div class="img-placeholder" style="padding:0; overflow:hidden; background:transparent;">
+            <img src="assets/newchurch.jpg" style="width:100%; height:auto; display:block; border-radius:12px;">
+          </div>
+          <figcaption>启用：2025年10月5日 <br></figcaption>
         </figure>
+
       </div>
       <!-- 十三、历届牧者 -->
       <h2>十三、历届牧者与传道</h2>
@@ -431,11 +458,73 @@
       <hr>
       <p style="text-align:center; color:#5f6e72; font-size:0.9rem; margin-top:1rem;">愿主坚固祂的教会 · 直到永远</p>
     </div>
+
     <script>
-      (function() {
-        // 所有图片占位用灰色方块 + 文字，保留全部内容，无需额外操作
-        console.log('丹绒士拔卫理公会历史走廊 loaded.');
-      })();
+      // Lightbox 功能
+      function openLightbox(imgElement) {
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxCaption = document.getElementById('lightboxCaption');
+        
+        // 获取图片源
+        const imgSrc = imgElement.src;
+        const imgAlt = imgElement.alt || '历史照片';
+        
+        // 获取图片的标题（从 figure 的 figcaption 中获取）
+        const figure = imgElement.closest('figure');
+        let captionText = imgAlt;
+        if (figure) {
+          const figcaption = figure.querySelector('figcaption');
+          if (figcaption) {
+            captionText = figcaption.textContent.trim() || imgAlt;
+          }
+        }
+        
+        // 设置图片和标题
+        lightboxImg.src = imgSrc;
+        lightboxImg.alt = imgAlt;
+        lightboxCaption.textContent = captionText;
+        
+        // 显示 lightbox
+        lightbox.classList.add('active');
+        document.body.style.overflow = 'hidden'; // 禁止滚动
+      }
+
+      function closeLightbox() {
+        const lightbox = document.getElementById('lightbox');
+        lightbox.classList.remove('active');
+        document.body.style.overflow = ''; // 恢复滚动
+      }
+
+      // 点击图片时打开 lightbox
+      document.addEventListener('DOMContentLoaded', function() {
+        const figures = document.querySelectorAll('.image-grid figure');
+        
+        figures.forEach(figure => {
+          figure.addEventListener('click', function(e) {
+            // 查找 figure 内的 img
+            const img = this.querySelector('img');
+            if (img && img.src) {
+              openLightbox(img);
+            }
+          });
+        });
+        
+        // ESC 键关闭
+        document.addEventListener('keydown', function(e) {
+          if (e.key === 'Escape') {
+            closeLightbox();
+          }
+        });
+      });
     </script>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+      <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+      <img class="lightbox-content" id="lightboxImg" src="" alt="放大图片">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
   </body>
 </html>
